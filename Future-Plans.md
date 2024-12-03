@@ -14,3 +14,7 @@ There is no particular order to this list, simply a list of things I'm interesti
 - Full endpoint tests using Jest.<br>
 - Full Zod implementation during Jest Testing to ensure of correct typing of all information coming from VRChat's API.<br>
 - Transform some type into their own class, instead of being each only types.<br>
+
+
+### Todos:
+- Full check VRChat Group data being fetched, depending on permissions. It seems that member data being fetch is different based on the position of the highest role you have.
