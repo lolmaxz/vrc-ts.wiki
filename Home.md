@@ -8,10 +8,10 @@ My goal for this document is to help as many people as possible to find informat
 
 <h4> 🐛 <u>Need help or want to report a bug?</u> </h4>
 If you need any help, please send me a friend request on Discord: `lolmaxz`.<br>
-If you discover a bug or discrepancy with VRChat's reponse, [please open an issue](https://github.com/lolmaxz/vrc-ts/issues) so I can take a look and potentially fix it!
+If you discover a bug or discrepancy with VRChat's reponse, <b>[[please open an issue|https://github.com/lolmaxz/vrc-ts/issues]]</b> so I can take a look and potentially fix it!
 
 <h2> Index of Information </h2>
-- **[Future Plans](https://github.com/lolmaxz/vrc-ts/wiki/Future-Plans)** <br>
+- <b>[[Future Plans|https://github.com/lolmaxz/vrc-ts/wiki/Future-Plans]]</b> <br>
 - Page 2 <br>
 - Page 3 <br>
 - Page 4 <br>
