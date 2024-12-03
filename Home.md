@@ -8,7 +8,7 @@ My goal for this document is to help as many people as possible to find informat
 
 <h4> Need help or want to report a bug? </h4>
 If you need any help, please send me a friend request on Discord: `lolmaxz`.<br>
-If you discover a bug or discrepancy with VRChat's reponse, please open an issue so I can take a look and potentially fix it!
+If you discover a bug or discrepancy with VRChat's reponse, [please open an issue](https://github.com/lolmaxz/vrc-ts/issues) so I can take a look and potentially fix it!
 
 <h2> Index of Information </h2>
 - Page 1 <br>
