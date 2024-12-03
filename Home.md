@@ -11,7 +11,7 @@ If you need any help, please send me a friend request on Discord: `lolmaxz`.<br>
 If you discover a bug or discrepancy with VRChat's reponse, [please open an issue](https://github.com/lolmaxz/vrc-ts/issues) so I can take a look and potentially fix it!
 
 <h2> Index of Information </h2>
-- Page 1 <br>
+- **[Future Plans](https://github.com/lolmaxz/vrc-ts/wiki/Future-Plans)** <br>
 - Page 2 <br>
 - Page 3 <br>
 - Page 4 <br>
