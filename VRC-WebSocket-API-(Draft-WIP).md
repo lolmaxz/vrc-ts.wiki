@@ -1,7 +1,3 @@
-You're absolutely right, and thank you for informing me. I'll update the documentation to reflect that the package is now available on NPM as **`vrc-ts`**. All imports in the examples will be adjusted to use this package.
-
----
-
 # WebSocket API Documentation
 
 The **WebSocket API** allows you to receive real-time updates from VRChat by establishing a WebSocket connection. This includes events related to users, friends, notifications, and groups. The `VRCWebSocket` class encapsulates the WebSocket connection and provides event handling for various VRChat events.
