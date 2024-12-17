@@ -10,6 +10,9 @@ My goal for this document is to help as many people as possible to find informat
 If you need any help, please send me a friend request on Discord: `lolmaxz`.<br>
 If you discover a bug or discrepancy with VRChat's reponse, <b>[[please open an issue|https://github.com/lolmaxz/vrc-ts/issues]]</b> so I can take a look and potentially fix it!
 
+<h4> Draft of Documentation on the right side </h4>
+You might need to unfold the page list on the right side bar. 👍 
+
 <h2> Index of Information </h2>
 - <b>[[Future Plans|https://github.com/lolmaxz/vrc-ts/wiki/Future-Plans]]</b> <br>
 - Page 2 <br>
