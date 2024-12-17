@@ -1,115 +1,116 @@
 # Prints API Documentation
 
-The **Prints API** allows you to retrieve a list of "prints" associated with a specific user. A "print" can be thought of as a captured moment or snapshot within VRChat, often including associated metadata such as the world and user information.
+This API allows you to retrieve a list of "prints" associated with a specified user. A "print" can be considered as a captured moment or snapshot in VRChat, including associated metadata such as the world, user information, and timestamps.
 
 ---
 
 ## Index
 
 1. [Overview](#1-overview)
-2. [Authentication](#2-authentication)
-3. [Available Endpoints](#3-available-endpoints)
-   - [`listPrints`](#listprints)
-4. [Data Types](#4-data-types)
-   - [`Prints` Type](#prints-type)
-5. [Example Usage](#5-example-usage)
+2. [Endpoints](#3-endpoints)
+   - [listPrints](#listprints)
+3. [Data Types](#4-data-types)
+   - [Prints](#prints-type)
+4. [Example Usage](#5-example-usage)
 
 ---
 
 ## 1. Overview
 
-The Prints API lets you retrieve snapshots ("prints") taken by or associated with a given user. This might include images captured in various worlds, along with metadata like the world name, author information, and timestamps.
+The **Prints API** provides functionality to retrieve a user's prints. These prints are snapshots taken in various worlds, each containing metadata like the author, current owner, timestamps, and associated image files.
 
 ---
 
-## 2. Authentication
+## 2. Endpoints
 
-You must be authenticated to use the Prints API. Ensure that you have successfully logged in using the `VRChatAPI` class and any necessary 2FA steps before calling `listPrints`.
+### 1. `listPrints`
 
-For authentication details, refer to the main [README authentication section](#authenticating).
+<details>
+<summary><strong>listPrints(userId: UserIdType): Promise<Prints[]></strong></summary>
 
----
+#### Purpose
 
-## 3. Available Endpoints
+Retrieve a list of prints associated with a given user.
 
-### `listPrints`
+#### Parameters
 
-**Purpose:** Retrieve a list of prints associated with a given user.
-
-**Method Signature:**
-
-```typescript
-listPrints(userId: UserIdType): Promise<Prints[]>
-```
-
-**Parameters:**
-
-- **`userId`** (`UserIdType`, required):
+- **`userId`** (`UserIdType`, required):  
   The ID of the user whose prints you want to retrieve.
 
-**Returns:**
+#### Returns
 
-- **`Promise<Prints[]>`**:
-  An array of `Prints` objects, each representing a captured print associated with the specified user.
+- **`Promise<Prints[]>`**: An array of `Prints` objects, each representing a print associated with the specified user.
 
-**Example Usage:**
+#### Example Usage
 
 ```typescript
 import { VRChatAPI } from 'vrc-ts';
 
-const api = new VRChatAPI();
-
 async function getUserPrints(userId: string) {
-  try {
-    await api.login();
-    const prints = await api.printsApi.listPrints(userId);
-    console.log(`User ${userId} has ${prints.length} prints.`);
-    prints.forEach((print) => {
-      console.log(`Print ID: ${print.id}, World: ${print.worldName}, Author: ${print.authorName}`);
-    });
-  } catch (error) {
-    console.error('Failed to retrieve prints:', error);
-  }
+  const api = new VRChatAPI();
+  await api.login();
+
+  const prints = await api.printsApi.listPrints(userId);
+  console.log(`User ${userId} has ${prints.length} prints.`);
+  prints.forEach((print) => {
+    console.log(`Print ID: ${print.id}, World: ${print.worldName}, Author: ${print.authorName}`);
+  });
 }
 
 getUserPrints('usr_abcdef12-3456-7890-abcd-ef1234567890');
 ```
 
+</details>
+
 ---
 
-## 4. Data Types
+## 3. Data Types
 
-### `Prints` Type
+### Prints Type
 
 ```typescript
-type Prints = {
-  authorId: string;        // The User ID of the author of the print
-  authorName: string;      // The display name of the author
-  createdAt: string;       // The timestamp when the print was created
+export type Prints = {
+  /** The User ID of the author of the print */
+  authorId: string;
+  /** The VRChat user display name of the author */
+  authorName: string;
+  /** The timestamp at which the print was created */
+  createdAt: string;
+  /** Information about the print file */
   files: {
-    fileId: string;        // File ID of the image
-    image: string;         // URL of the image
+    /** File ID of the image */
+    fileId: string;
+    /** File location (URL) of the image */
+    image: string;
   };
-  id: string;              // The ID of the Print
-  note?: string;           // Optional note attached to the print
-  ownerId: string;         // The User ID of the current owner of the print
-  sharedBy: string;        // The User ID of the user who shared this print
-  timestamp: string;       // Another timestamp associated with the print
-  worldId: string;         // The World ID where the print was taken
-  worldName: string;       // The name of the world the print was taken in
+  /** The ID of the Print */
+  id: string;
+  /** Optional note attached to the print */
+  note?: string;
+  /** The User ID of the current owner of the print */
+  ownerId: string;
+  /** The User ID of the user who shared this print */
+  sharedBy: string;
+  /** Another timestamp associated with the print */
+  timestamp: string;
+  /** The World ID where the print was taken */
+  worldId: string;
+  /** The name of the world where the print was taken */
+  worldName: string;
 };
 ```
 
 **Key Fields:**
 
-- **`authorId`** / **`authorName`**: Identifies the original creator/author of the print.
-- **`ownerId`**: The current owner of the print. This might differ from the `authorId` if the print has changed ownership.
-- **`files`**: Contains file-related information, including a URL to the image file.
-- **`worldId`** / **`worldName`**: Identifies where the print was taken.
+- **`authorId`, `authorName`**: Identify the original creator/author of the print.
+- **`ownerId`**: The current owner of the print, possibly different from the author.
+- **`files`**: Contains file-related information including the URL of the image.
+- **`worldId`, `worldName`**: Identify the world where the print was taken.
+- **`note`**: Optional note that may be attached to the print.
 
 ---
 
-## 5. Example Usage
+## 4. Example Usage
 
 ```typescript
 import { VRChatAPI } from 'vrc-ts';
@@ -136,6 +137,6 @@ showUserPrints();
 
 ---
 
-**Note:** As with other endpoints, ensure that you are logged in and authenticated before calling `listPrints`. The VRChat API might evolve over time, so consider checking the repository or VRChat community sources for the most up-to-date information.
+**Note:** As with other endpoints, ensure you are authenticated before calling `listPrints`. The VRChat API may evolve over time, so consider checking the repository or community resources for the most up-to-date information.
 
 Happy printing!
