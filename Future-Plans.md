@@ -4,6 +4,7 @@ Here I am detailing what I'm considering working on going forward with this proj
 There is no particular order to this list, simply a list of things I'm interesting in doing next.<br>
 
 ## Current Next Goal
+🟢 **Implementing 2FA Secret in the constructor** See [[Issue 29:https://github.com/lolmaxz/vrc-ts/issues/29]]
 🟢 **Review all information from VRChat's API**.<br>
 🟢 **Add even more documentation on as many attributes and types, method, class, as possible.**
 <br><br>
