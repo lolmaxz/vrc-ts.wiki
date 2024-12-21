@@ -549,6 +549,7 @@ type Instance = {
   hardclose?: boolean;
   hasCapacityForYou?: boolean;
   closedAt?: string;
+  ageGate?: boolean;
 };
 ```
 
