@@ -1296,6 +1296,7 @@ listGroupMembers(options: {
   n?: number;
   offset?: number;
   sort?: 'joinedAt:asc' | 'joinedAt:desc';
+  roleId?: string;
 }): Promise<GroupMember[]>
 ```
 
@@ -1312,6 +1313,9 @@ listGroupMembers(options: {
 
   - **`sort`** (string, optional):  
     Sorting order. Options: `'joinedAt:asc'`, `'joinedAt:desc'`.
+
+  - **`roleId`** (string, optional):  
+    Filtering group members that have a specific Group Role, by Group Role ID.
 
 #### Returns
 
