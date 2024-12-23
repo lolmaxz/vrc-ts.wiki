@@ -24,6 +24,12 @@ The **Avatar API** allows you to manage avatars in VRChat—create, update, dele
 
 9. [`listFavoritedAvatars`](#9-listfavoritedavatars) - List favorited avatars.
 
+10. [`getImpostorQueueStats`](#10-getImpostorQueueStats) - Lets you know the average time for treating an impostor.
+
+11. [`generateImpostor`](#11-generateImpostor) - Generate an Impostor
+
+12. [`deleteImpostor`](#12-deleteImpostor) - Delete an Impostor
+
 ---
 
 ## Endpoints
@@ -508,6 +514,109 @@ const avatarsWithTags = await vrchatApi.avatarsApi.listFavoritedAvatars({
   n: 10,
 });
 console.log(avatarsWithTags);
+```
+
+</details>
+
+---
+
+### 10. `getImpostorQueueStats`
+
+<details>
+<summary>Get the current average time for generating an Impostor</summary>
+
+#### Method Signature
+
+```typescript
+getImpostorQueueStats(): Promise<ImpostorQueue>
+```
+
+#### Returns
+
+- **`Promise<ImpostorQueue>`**: A promise that resolves to an `ImpostorQueue` object.
+
+#### Example Usage
+
+```typescript
+// Example: Get current Queue status
+const queueStats = await vrchatApi.avatarsApi.getImpostorQueueStats();
+console.log(queueStats);
+```
+
+</details>
+
+---
+
+### 11. `generateImpostor`
+
+<details>
+<summary>Generate an Impostor</summary>
+
+#### Purpose
+
+Generate an Impostor for an avatar. This will create a new Impostor for the specified avatar.
+
+#### Method Signature
+
+```typescript
+generateImpostor(options: { avatarId: string }): Promise<ImpostorCreation>
+```
+
+#### Parameters
+
+- **`options`** (object):
+  - **`AvatarId`** (string, required):  
+    The ID of the avatar to generate an Impostor for.
+
+#### Returns
+
+- **`Promise<ImpostorCreation>`**: A promise that resolves to an `ImpostorCreation` object.
+
+#### Example Usage
+
+```typescript
+// Example: Generate an impostor, get impostor generation data.
+const avatarId: 'avtr_12345678-1234-1234-1234-1234567890ab',
+const impostorGenerateData = await vrchatApi.avatarsApi.generateImpostor({ avatarId });
+console.log(impostorGenerateData);
+```
+
+</details>
+
+---
+
+### 12. `deleteImpostor`
+
+<details>
+<summary>Delete an Impostor</summary>
+
+#### Purpose
+
+Delete an Impostor for an avatar. This will delete the specified Impostor from the avatar ID.
+
+#### Method Signature
+
+```typescript
+deleteImpostor(options: { avatarId: string }): Promise<ImpostorDeletion>
+```
+
+#### Parameters
+
+- **`options`** (object):
+  - **`AvatarId`** (string, required):
+    The ID of the avatar to delete the Impostor from.
+
+#### Returns
+
+- **`Promise<ImpostorDeletion>`**: A promise that resolves to an `ImpostorDeletion` object.
+
+#### Example Usage
+
+```typescript
+// Example: Get data about deleted Impostor
+const avatarId: 'avtr_12345678-1234-1234-1234-1234567890ab',
+const deleteImpostor = await vrchatApi.avatarsApi.deleteImpostor({ avatarId });
+console.log(deleteImpostor);
 ```
 
 </details>
