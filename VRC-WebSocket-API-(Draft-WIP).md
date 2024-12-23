@@ -35,8 +35,8 @@ The `VRCWebSocket` class extends the standard `WebSocket` class and handles the 
 
 To use the WebSocket API, you need to:
 
-- Instantiate the `VRCWebSocket` class with your authenticated `VRChatAPI` instance.
-- Specify which events you want to listen to.
+- Instantiate the `VRCWebSocket` class with your authenticated `VRChatAPI` instance or by specifying the URL and User-Agent manually.
+- Specify which events you want to listen to. (Default is all events.)
 - Implement event listeners to handle the incoming events, ensuring that you specify the correct types for TypeScript.
 
 
@@ -117,9 +117,11 @@ Initialize a new WebSocket connection to VRChat's WebSocket server.
 
 ```typescript
 constructor(options: {
-  vrchatAPI: VRChatAPI;
+  vrchatAPI?: VRChatAPI;
   eventsToListenTo?: EventType[];
   logAllEvents?: boolean;
+  customURL?: string;
+  customUserAgent?: string;
 })
 ```
 
@@ -127,14 +129,20 @@ constructor(options: {
 
 - **`options`** (object, required):
 
-  - **`vrchatAPI`** (`VRChatAPI`, required):  
-    An authenticated instance of the `VRChatAPI` class.
+  - **`vrchatAPI`** (`VRChatAPI`, optional):
+    An authenticated instance of the `VRChatAPI` class. If omitted, you must provide a custom WebSocket URL and User-Agent header.
 
   - **`eventsToListenTo`** (`EventType[]`, optional):  
     An array of event types you want to listen to. If omitted or empty, the WebSocket will listen to **all events**.
 
   - **`logAllEvents`** (`boolean`, optional):  
     If `true`, all events received will be logged to the console. Default is `false`.
+
+  - **`customURL`** (`string`, optional):
+    A custom WebSocket URL to connect to. If omitted, the default VRChat WebSocket URL will be used. A User-Agent header is required for custom URLs (if no VRChatAPI instance is provided).
+
+  - **`customUserAgent`** (`string`, optional):
+    A custom User-Agent header to use when connecting to a custom WebSocket URL. Required if `customURL` is provided and no VRChatAPI instance is provided.
 
 #### Example Usage
 
