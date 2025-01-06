@@ -15,7 +15,7 @@ You might need to unfold the page list on the right side bar. 👍
 
 <h2> Index of Information </h2>
 - <b>[[Future Plans|https://github.com/lolmaxz/vrc-ts/wiki/Future-Plans]]</b> <br>
-- Page 2 <br>
-- Page 3 <br>
-- Page 4 <br>
-- Page 5 <br>
+
+
+<h2> API WIKI </h2>
+- <b>[[|]]</b>
