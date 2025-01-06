@@ -15,6 +15,8 @@ You might need to unfold the page list on the right side bar. 👍
 
 <h2> Index of Information </h2>
 - <b>[[Future Plans|https://github.com/lolmaxz/vrc-ts/wiki/Future-Plans]]</b> <br>
+- <b>[[.ENV Set-Up|https://github.com/lolmaxz/vrc-ts/wiki/.env-Variables]]</b><br>
+- <b>[[Websocket Documentation|https://github.com/lolmaxz/vrc-ts/wiki/VRC-WebSocket-API-(Draft-WIP)]]</b><br>
 
 
 <h2> API WIKI </h2>
