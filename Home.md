@@ -18,4 +18,21 @@ You might need to unfold the page list on the right side bar. 👍
 
 
 <h2> API WIKI </h2>
-- <b>[[|]]</b>
+- <b>[[Auth API|https://github.com/lolmaxz/vrc-ts/wiki/Auth-API-(Draft-WIP)]]</b>
+- <b>[[Avatars API|https://github.com/lolmaxz/vrc-ts/wiki/Avatars-API-(Draft-WIP)]]</b>
+- <b>[[Beta API|https://github.com/lolmaxz/vrc-ts/wiki/Beta-API-(Draft-WIP)]]</b>
+- <b>[[Economy API|https://github.com/lolmaxz/vrc-ts/wiki/Economy-API-(Draft-WIP)]]</b>
+- <b>[[Favorites API|https://github.com/lolmaxz/vrc-ts/wiki/Favorites-API-(Draft-WIP)]]</b>
+- <b>[[Files API|https://github.com/lolmaxz/vrc-ts/wiki/Files-API-(Draft-WIP)]]</b>
+- <b>[[Friends API|https://github.com/lolmaxz/vrc-ts/wiki/Friends-API-(Draft-WIP)]]</b>
+- <b>[[Groups API|https://github.com/lolmaxz/vrc-ts/wiki/Groups-API-(Draft-WIP)]]</b>
+- <b>[[Instances API|https://github.com/lolmaxz/vrc-ts/wiki/Instances-API-(Draft-WIP)]]</b>
+- <b>[[Invites API|https://github.com/lolmaxz/vrc-ts/wiki/Invites-API-(Draft-(WIP)]]</b>
+- <b>[[Jams Enpoint|https://github.com/lolmaxz/vrc-ts/wiki/Jams-Enpoint-(Draft-WIP)]]</b>
+- <b>[[Notifications API|https://github.com/lolmaxz/vrc-ts/wiki/Notifications-API-(Draft-WIP)]]</b>
+- <b>[[Permissions API|https://github.com/lolmaxz/vrc-ts/wiki/Permissions-API-(Draft-WIP)]]</b>
+- <b>[[Player Moderation API|https://github.com/lolmaxz/vrc-ts/wiki/Player-Moderation-API-(Draft-WIP)]]</b>
+- <b>[[Prints API|https://github.com/lolmaxz/vrc-ts/wiki/Prints-API-(Draft-WIP)]]</b>
+- <b>[[System API|https://github.com/lolmaxz/vrc-ts/wiki/System-API-(Draft-WIP)]]</b>
+- <b>[[Users Enpoint|https://github.com/lolmaxz/vrc-ts/wiki/Users-Enpoint-(Draft-WIP)]]</b>
+- <b>[[Worlds API|https://github.com/lolmaxz/vrc-ts/wiki/Worlds-API-(Draft-WIP)]]</b>
