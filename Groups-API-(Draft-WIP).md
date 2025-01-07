@@ -90,7 +90,7 @@ searchGroups(options: {
 
 ```typescript
 // Example: Search for groups with the name "Explorers"
-const groups = await vrchatApi.groupsApi.searchGroups({
+const groups = await vrchatApi.groupApi.searchGroups({
   query: 'Explorers',
   n: 20,
 });
@@ -161,7 +161,7 @@ createGroup(options: {
 
 ```typescript
 // Example: Create a new group
-const newGroup = await vrchatApi.groupsApi.createGroup({
+const newGroup = await vrchatApi.groupApi.createGroup({
   name: 'Adventurers Guild',
   shortCode: 'ADV',
   roleTemplate: 'managedFree',
@@ -212,7 +212,7 @@ getGroupByID(options: {
 ```typescript
 // Example: Get information about a specific group
 const groupId = 'grp_12345678-1234-1234-1234-1234567890ab';
-const groupInfo = await vrchatApi.groupsApi.getGroupByID({ groupId, includeRoles: true });
+const groupInfo = await vrchatApi.groupApi.getGroupByID({ groupId, includeRoles: true });
 console.log(groupInfo);
 ```
 
@@ -294,7 +294,7 @@ updateGroup(options: {
 
 ```typescript
 // Example: Update a group's description and tags
-const updatedGroup = await vrchatApi.groupsApi.updateGroup({
+const updatedGroup = await vrchatApi.groupApi.updateGroup({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
   description: 'An updated description.',
   tags: ['gaming', 'community'],
@@ -336,7 +336,7 @@ deleteGroup(options: { groupId: string }): Promise<RequestSuccess>
 
 ```typescript
 // Example: Delete a group
-const response = await vrchatApi.groupsApi.deleteGroup({
+const response = await vrchatApi.groupApi.deleteGroup({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
 });
 console.log(response);
@@ -390,7 +390,7 @@ getGroupPosts(options: {
 
 ```typescript
 // Example: Get recent posts from a group
-const groupPosts = await vrchatApi.groupsApi.getGroupPosts({
+const groupPosts = await vrchatApi.groupApi.getGroupPosts({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
   n: 10,
 });
@@ -457,7 +457,7 @@ createGroupPost(options: {
 
 ```typescript
 // Example: Create a new group post
-const newPost = await vrchatApi.groupsApi.createGroupPost({
+const newPost = await vrchatApi.groupApi.createGroupPost({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
   title: 'Welcome to the Group!',
   content: 'Hello everyone, welcome to our group.',
@@ -507,7 +507,7 @@ deleteGroupPost(options: {
 
 ```typescript
 // Example: Delete a group post
-const response = await vrchatApi.groupsApi.deleteGroupPost({
+const response = await vrchatApi.groupApi.deleteGroupPost({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
   postId: 'post_12345678-1234-1234-1234-1234567890ab',
 });
@@ -566,7 +566,7 @@ getGroupAuditLogs(options: {
 
 ```typescript
 // Example: Get audit logs for a group
-const auditLogs = await vrchatApi.groupsApi.getGroupAuditLogs({
+const auditLogs = await vrchatApi.groupApi.getGroupAuditLogs({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
   n: 50,
 });
@@ -617,7 +617,7 @@ getGroupBans(options: {
 
 ```typescript
 // Example: Get list of banned users in a group
-const bannedUsers = await vrchatApi.groupsApi.getGroupBans({
+const bannedUsers = await vrchatApi.groupApi.getGroupBans({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
   n: 20,
 });
@@ -664,7 +664,7 @@ banGroupMember(options: {
 
 ```typescript
 // Example: Ban a user from a group
-const bannedMember = await vrchatApi.groupsApi.banGroupMember({
+const bannedMember = await vrchatApi.groupApi.banGroupMember({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
   userId: 'usr_abcdef12-3456-7890-abcd-ef1234567890',
 });
@@ -711,7 +711,7 @@ unbanGroupMember(options: {
 
 ```typescript
 // Example: Unban a user from a group
-const unbannedMember = await vrchatApi.groupsApi.unbanGroupMember({
+const unbannedMember = await vrchatApi.groupApi.unbanGroupMember({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
   userId: 'usr_abcdef12-3456-7890-abcd-ef1234567890',
 });
@@ -782,7 +782,7 @@ createGroupGallery(options: {
 
 ```typescript
 // Example: Create a new gallery in a group
-const newGallery = await vrchatApi.groupsApi.createGroupGallery({
+const newGallery = await vrchatApi.groupApi.createGroupGallery({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
   name: 'Event Photos',
   description: 'Photos from group events.',
@@ -843,7 +843,7 @@ getGroupGalleryImages(options: {
 
 ```typescript
 // Example: Get images from a group gallery
-const galleryImages = await vrchatApi.groupsApi.getGroupGalleryImages({
+const galleryImages = await vrchatApi.groupApi.getGroupGalleryImages({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
   groupGalleryId: 'gal_12345678-1234-1234-1234-1234567890ab',
   n: 10,
@@ -912,7 +912,7 @@ updateGroupGallery(options: {
 
 ```typescript
 // Example: Update a group gallery
-const updatedGallery = await vrchatApi.groupsApi.updateGroupGallery({
+const updatedGallery = await vrchatApi.groupApi.updateGroupGallery({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
   groupGalleryId: 'gal_12345678-1234-1234-1234-1234567890ab',
   description: 'Updated gallery description.',
@@ -958,7 +958,7 @@ deleteGroupGallery(options: {
 
 ```typescript
 // Example: Delete a group gallery
-const response = await vrchatApi.groupsApi.deleteGroupGallery({
+const response = await vrchatApi.groupApi.deleteGroupGallery({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
   groupGalleryId: 'gal_12345678-1234-1234-1234-1234567890ab',
 });
@@ -1007,7 +1007,7 @@ addGroupGalleryImage(options: {
 
 ```typescript
 // Example: Add an image to a group gallery
-const newImage = await vrchatApi.groupsApi.addGroupGalleryImage({
+const newImage = await vrchatApi.groupApi.addGroupGalleryImage({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
   groupGalleryId: 'gal_12345678-1234-1234-1234-1234567890ab',
   fileId: 'file_abcdef12-3456-7890-abcd-ef1234567890',
@@ -1056,7 +1056,7 @@ deleteGroupGalleryImage(options: {
 
 ```typescript
 // Example: Delete an image from a group gallery
-const response = await vrchatApi.groupsApi.deleteGroupGalleryImage({
+const response = await vrchatApi.groupApi.deleteGroupGalleryImage({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
   groupGalleryId: 'gal_12345678-1234-1234-1234-1234567890ab',
   groupGalleryImageId: 'img_abcdef12-3456-7890-abcd-ef1234567890',
@@ -1097,7 +1097,7 @@ getGroupInvitesSent(options: { groupId: string }): Promise<GroupMember[]>
 
 ```typescript
 // Example: Get sent group invites
-const invites = await vrchatApi.groupsApi.getGroupInvitesSent({
+const invites = await vrchatApi.groupApi.getGroupInvitesSent({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
 });
 console.log(invites);
@@ -1145,7 +1145,7 @@ inviteUserToGroup(options: {
 
 ```typescript
 // Example: Invite a user to a group
-const success = await vrchatApi.groupsApi.inviteUserToGroup({
+const success = await vrchatApi.groupApi.inviteUserToGroup({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
   userId: 'usr_abcdef12-3456-7890-abcd-ef1234567890',
 });
@@ -1190,7 +1190,7 @@ deleteUserInvite(options: {
 
 ```typescript
 // Example: Delete a user invite
-const success = await vrchatApi.groupsApi.deleteUserInvite({
+const success = await vrchatApi.groupApi.deleteUserInvite({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
   userId: 'usr_abcdef12-3456-7890-abcd-ef1234567890',
 });
@@ -1230,7 +1230,7 @@ joinGroup(options: { groupId: string }): Promise<GroupMember[]>
 
 ```typescript
 // Example: Join a group
-const members = await vrchatApi.groupsApi.joinGroup({
+const members = await vrchatApi.groupApi.joinGroup({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
 });
 console.log(members);
@@ -1269,7 +1269,7 @@ leaveGroup(options: { groupId: string }): Promise<boolean>
 
 ```typescript
 // Example: Leave a group
-const success = await vrchatApi.groupsApi.leaveGroup({
+const success = await vrchatApi.groupApi.leaveGroup({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
 });
 console.log(success); // true
@@ -1325,7 +1325,7 @@ listGroupMembers(options: {
 
 ```typescript
 // Example: List members of a group
-const members = await vrchatApi.groupsApi.listGroupMembers({
+const members = await vrchatApi.groupApi.listGroupMembers({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
   n: 50,
   sort: 'joinedAt:desc',
@@ -1371,7 +1371,7 @@ getGroupMember(options: {
 
 ```typescript
 // Example: Get information about a group member
-const memberInfo = await vrchatApi.groupsApi.getGroupMember({
+const memberInfo = await vrchatApi.groupApi.getGroupMember({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
   userId: 'usr_abcdef12-3456-7890-abcd-ef1234567890',
 });
@@ -1427,7 +1427,7 @@ updateGroupMember(options: {
 
 ```typescript
 // Example: Update a group member's visibility
-const updatedMember = await vrchatApi.groupsApi.updateGroupMember({
+const updatedMember = await vrchatApi.groupApi.updateGroupMember({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
   userId: 'usr_abcdef12-3456-7890-abcd-ef1234567890',
   visibility: 'friends',
@@ -1473,7 +1473,7 @@ kickGroupMember(options: {
 
 ```typescript
 // Example: Kick a member from a group
-const success = await vrchatApi.groupsApi.kickGroupMember({
+const success = await vrchatApi.groupApi.kickGroupMember({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
   userId: 'usr_abcdef12-3456-7890-abcd-ef1234567890',
 });
@@ -1521,7 +1521,7 @@ addRoleToGroupMember(options: {
 
 ```typescript
 // Example: Add a role to a group member
-const roles = await vrchatApi.groupsApi.addRoleToGroupMember({
+const roles = await vrchatApi.groupApi.addRoleToGroupMember({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
   userId: 'usr_abcdef12-3456-7890-abcd-ef1234567890',
   groupRoleId: 'role_12345678-1234-1234-1234-1234567890ab',
@@ -1566,7 +1566,7 @@ removeRoleFromGroupMember(options: {
 
 ```typescript
 // Example: Remove a role from a group member
-const roles = await vrchatApi.groupsApi.removeRoleFromGroupMember({
+const roles = await vrchatApi.groupApi.removeRoleFromGroupMember({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
   userId: 'usr_abcdef12-3456-7890-abcd-ef1234567890',
   groupRoleId: 'role_12345678-1234-1234-1234-1234567890ab',
@@ -1609,7 +1609,7 @@ listGroupPermissions(options: {
 
 ```typescript
 // Example: List group permissions
-const permissions = await vrchatApi.groupsApi.listGroupPermissions({
+const permissions = await vrchatApi.groupApi.listGroupPermissions({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
 });
 console.log(permissions);
@@ -1650,7 +1650,7 @@ getGroupJoinRequests(options: {
 
 ```typescript
 // Example: Get group join requests
-const requests = await vrchatApi.groupsApi.getGroupJoinRequests({
+const requests = await vrchatApi.groupApi.getGroupJoinRequests({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
 });
 console.log(requests);
@@ -1691,7 +1691,7 @@ cancelGroupJoinRequest(options: {
 
 ```typescript
 // Example: Cancel a join request
-const success = await vrchatApi.groupsApi.cancelGroupJoinRequest({
+const success = await vrchatApi.groupApi.cancelGroupJoinRequest({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
 });
 console.log(success); // true
@@ -1737,7 +1737,7 @@ respondGroupJoinRequest(options: {
 
 ```typescript
 // Example: Accept a user's join request
-const success = await vrchatApi.groupsApi.respondGroupJoinRequest({
+const success = await vrchatApi.groupApi.respondGroupJoinRequest({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
   userId: 'usr_abcdef12-3456-7890-abcd-ef1234567890',
   action: 'accept',
@@ -1780,7 +1780,7 @@ getGroupRoles(options: {
 
 ```typescript
 // Example: Get roles in a group
-const roles = await vrchatApi.groupsApi.getGroupRoles({
+const roles = await vrchatApi.groupApi.getGroupRoles({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
 });
 console.log(roles);
@@ -1833,7 +1833,7 @@ createGroupRole(options: {
 
 ```typescript
 // Example: Create a new role
-const newRole = await vrchatApi.groupsApi.createGroupRole({
+const newRole = await vrchatApi.groupApi.createGroupRole({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
   name: 'Event Organizer',
   description: 'Organizes events for the group.',
@@ -1887,7 +1887,7 @@ updateGroupRole(options: {
 
 ```typescript
 // Example: Update a group role
-const updatedRoles = await vrchatApi.groupsApi.updateGroupRole({
+const updatedRoles = await vrchatApi.groupApi.updateGroupRole({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
   groupRoleId: 'role_12345678-1234-1234-1234-1234567890ab',
   name: 'Senior Member',
@@ -1932,7 +1932,7 @@ deleteGroupRole(options: {
 
 ```typescript
 // Example: Delete a group role
-const remainingRoles = await vrchatApi.groupsApi.deleteGroupRole({
+const remainingRoles = await vrchatApi.groupApi.deleteGroupRole({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
   groupRoleId: 'role_12345678-1234-1234-1234-1234567890ab',
 });
@@ -1974,7 +1974,7 @@ getGroupInstances(options: {
 
 ```typescript
 // Example: Get group instances
-const instances = await vrchatApi.groupsApi.getGroupInstances({
+const instances = await vrchatApi.groupApi.getGroupInstances({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
 });
 console.log(instances);
@@ -2026,7 +2026,7 @@ editGroupPost(options: {
 
 ```typescript
 // Example: Edit a group post
-const editedPost = await vrchatApi.groupsApi.editGroupPost({
+const editedPost = await vrchatApi.groupApi.editGroupPost({
   groupId: 'grp_12345678-1234-1234-1234-1234567890ab',
   notificationId: 'post_12345678-1234-1234-1234-1234567890ab',
   title: 'Updated Title',
