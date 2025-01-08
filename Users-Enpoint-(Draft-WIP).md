@@ -174,7 +174,7 @@ Get a list of groups that a user is a member of.
 #### Method Signature
 
 ```typescript
-getUserGroups(userId?: string): Promise<Group[]>
+getUserGroups({userId?: string}): Promise<Group[]>
 ```
 
 #### Parameters
@@ -195,9 +195,10 @@ console.log(myGroups);
 
 // Example: Get groups for another user
 const userId = 'usr_12345678-1234-1234-1234-1234567890ab';
-const userGroups = await vrchatApi.userApi.getUserGroups(userId);
+const userGroups = await vrchatApi.userApi.getUserGroups({userId: userId});
 console.log(userGroups);
 ```
+note: if the userID isnt valid, the currently logged in user id will be used instead!
 
 ---
 
